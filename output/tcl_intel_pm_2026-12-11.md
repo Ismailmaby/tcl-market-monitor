@@ -3,13 +3,13 @@
 > WARNING: AI analysis step failed or returned no parseable output this run. Article list below is real; summarized insight sections are missing. Check GitHub Actions log.
 
 ## Real News Sources
-- [Sweat Synergy. When Fitness Becomes a Way to Connect, Exploring New Possibilities for Hospitality.](https://www.hospitalitynet.org/news/4136007/sweat-synergy-when-fitness-becomes-a-way-to-connect-exploring-new-possibilities-for-hospitality) — HospitalityNet Fri, 11 De
-- [Skift Global Forum East 2026: The Gulf’s Next Growth Cycle Is Taking Shape](https://skift.com/2026/12/10/skift-global-forum-east-2026-the-gulfs-next-growth-cycle-is-taking-shape/) — Skift Thu, 10 De
-- [Más de 11 millones de turistas visitaron República Dominicana hasta noviembre](https://www.hosteltur.com/180526_mas-de-11-millones-de-turistas-visitaron-republica-dominicana-hasta-noviembre.html) — Hosteltur LATAM Fri, 11 De
+- [2027 Opportunity Report for Luxury Hotels & Lodges](https://www.hospitalitynet.org/opinion/4136014/2027-opportunity-report-for-luxury-hotels-lodges) — HospitalityNet Fri, 11 De
+- [Oman’s Monsoon Season Drew More Visitors, but Salalah’s Hotels Earned Less](https://skift.com/2026/12/11/omans-monsoon-season-drew-more-visitors-but-salalahs-hotels-earned-less/) — Skift Fri, 11 De
+- [GSTV names Leigh Lowery chief revenue officer](https://www.digitalsignagetoday.com/news/gstv-names-leigh-lowery-chief-revenue-officer/) — Digital Signage Today Fri, 11 De
+- [El único hotel de Meliá en Zanzíbar dará el salto al Gran Lujo en 2027](https://www.hosteltur.com/180542_el-unico-hotel-de-melia-en-zanzibar-dara-el-salto-al-gran-lujo-en-2027.html) — Hosteltur LATAM Fri, 11 De
 - [Accor and TUI: Two Tourism Giants, Two Very Different Visions for the Future of Travel](https://eturbonews.com/accor-tui-contrasting-business-models-future-global-tourism/) — eTurboNews Thu, 10 De
-- [Business Traveller Adventskalender, Tag 11: Gewinnen Sie ein professionelles Darts-Set von Winmau und Red Dragon!](https://www.businesstraveller.com/competitions/business-traveller-adventskalender-tag-10-gewinnen-sie-eine-sandisk-portable-ssd-im-wert-von-196-euro/) — Business Traveller Thu, 10 De
-- [Capsule hotels show how hostels can compete on experience, not room size](https://www.hospitalitynet.org/opinion/4135994/capsule-hotels-show-how-hostels-can-compete-on-experience-not-room-size) — HospitalityNet Thu, 10 De
-- [Vrbo Follows Airbnb With Limits on Checkout Chores and Guest Penalties](https://skift.com/2026/12/10/vrbo-follows-airbnb-with-limits-on-checkout-chores-and-guest-penalties/) — Skift Thu, 10 De
-- [El criterio, la nueva ventaja competitiva de las empresas en la era de la IA](https://www.hosteltur.com/180525_el-criterio-la-nueva-ventaja-competitiva-de-las-empresas-en-la-era-de-la-ia.html) — Hosteltur LATAM Fri, 11 De
-- [Jamaica Tourism Director Wants Tourism Dollars to Reach More Local Entrepreneurs](https://eturbonews.com/jamaica-tourism-digital-payments-local-entrepreneurs/) — eTurboNews Wed, 09 De
-- [Serviced Apartments: Kürzer wohnen, mehr zahlen – fast wie im Hotel](https://www.businesstraveller.com/news/serviced-apartments-kuerzer-wohnen-mehr-zahlen-fast-wie-im-hotel/) — Business Traveller Thu, 10 De
+- [O’Two Hotels: A New Perspective on Luxury in Cape Town](https://www.businesstraveller.com/sponsored/otwo-hotels-a-new-perspective-on-luxury-in-cape-town/) — Business Traveller Fri, 11 De
+- [Majority of Americans with Holiday Travel Plans Would Change or Cancel Them if Government Shuts Down](https://www.hospitalitynet.org/news/4136015/majority-of-americans-with-holiday-travel-plans-would-change-or-cancel-them-if-government-shuts-down) — HospitalityNet Fri, 11 De
+- [Skift Global Forum East 2026: The Gulf’s Next Growth Cycle Is Taking Shape](https://skift.com/2026/12/10/skift-global-forum-east-2026-the-gulfs-next-growth-cycle-is-taking-shape/) — Skift Thu, 10 De
+- [World Out of Home Organization Congress set for June](https://www.digitalsignagetoday.com/news/world-out-of-home-organization-congress-set-for-june/) — Digital Signage Today Fri, 11 De
+- [Aubamar vende los Apartamentos Orlando para financiar su expansión en Playa de Palma](https://www.hosteltur.com/180538_aubamar-vende-los-apartamentos-orlando-para-financiar-su-expansion-en-playa-de-palma.html) — Hosteltur LATAM Fri, 11 De

@@ -3,13 +3,13 @@
 > WARNING: AI analysis step failed or returned no parseable output this run. Article list below is real; summarized insight sections are missing. Check GitHub Actions log.
 
 ## Real News Sources
-- [HFTP AI Collective Releases First Phase of Hospitality AI Governance Blueprint](https://www.hospitalitynet.org/news/4136064/hftp-ai-collective-releases-first-phase-of-hospitality-ai-governance-blueprint) — HospitalityNet Tue, 15 De
-- [What next for AIA and the hotel sector?](https://www.hotelmanagement.net/resource/what-next-aia-and-hotel-sector) — Hotel Management Mon, 14 De
+- [Hospitality Students Look Past the GM Track, AI Assistants Cap What Guests See, and Free Cancellation Gets a Price](https://www.hospitalitynet.org/editorial/4136096/hospitality-students-look-past-the-gm-track-ai-assistants-cap-what-guests-see-and-free-cancellation-gets-a-price) — HospitalityNet Tue, 15 De
+- [149-Unit Resort Opportunity at Jiminy Peak](https://www.hotelmanagement.net/resource/149-unit-resort-opportunity-jiminy-peak) — Hotel Management Tue, 15 De
 - [Prism’s IPO Draws a Bid Tied to Motel 6’s Biggest Franchisee](https://skift.com/2026/12/15/prisms-ipo-draws-a-bid-tied-to-motel-6s-biggest-franchisee/) — Skift Tue, 15 De
-- [Sony Electronics intros LED display to Crestron ecosystem](https://www.digitalsignagetoday.com/news/sony-electronics-intros-led-display-to-crestron-ecosystem/) — Digital Signage Today Mon, 14 De
-- [Riu Hotels AND Resorts reabre el Riu Palace Jamaica tras una reforma integral](https://www.hosteltur.com/180599_riu-hotels-resorts-reabre-el-riu-palace-jamaica-tras-una-reforma-integral.html) — Hosteltur LATAM Tue, 15 De
-- [Japan Joins Global Tourism Leaders Honoured by WTTC in 2026: All Award Winners](https://eturbonews.com/wttc-awards-2026-all-winners/) — eTurboNews Mon, 14 De
-- [Business Traveller Adventskalender, Tag 15: Gewinnen Sie ein gemütliches Winterschuh-Set von Palladium für die kalte Jahreszeit im Wert von 170 Euro.](https://www.businesstraveller.com/competitions/business-traveller-adventskalender-tag-15-gewinnen-sie-ein-gemutliches-winterschuh-set-von-palladium-fur-die-kalte-jahreszeit-im-wert-von-170-euro/) — Business Traveller Mon, 14 De
-- [Canary Transformed the Guest Journey at Gila River Resorts & Casinos—Here's How](https://www.hospitalitynet.org/casestudy/4135993/canary-transformed-the-guest-journey-at-gila-river-resorts-casinosheres-how) — HospitalityNet Mon, 14 De
-- [The Modern Hotel Stay: High-Tech Convenience, Human Connection](https://www.hotelmanagement.net/resource/modern-hotel-stay-high-tech-convenience-human-connection) — Hotel Management Fri, 11 De
+- [Engagis celebrates 25 years of innovation](https://www.digitalsignagetoday.com/news/engagis-celebrates-25-years-of-innovation/) — Digital Signage Today Tue, 15 De
+- [NH Collection abrirá su primer hotel en Australia en junio de 2027](https://www.hosteltur.com/180604_nh-collection-abrira-su-primer-hotel-en-australia-en-junio-de-2027.html) — Hosteltur LATAM Tue, 15 De
+- [Nashville on a Small-Business Budget: How to Make Business Travel Pay Off in Music City](https://eturbonews.com/nashville-business-travel-small-business-budget/) — eTurboNews Tue, 15 De
+- [Gatwick’s £7bn Overhaul: Bigger Terminals, New Hotels and Second Runway by 2035](https://www.businesstraveller.com/news/gatwicks-7bn-overhaul-expanded-terminals-new-hotels-and-second-runway-by-2035/) — Business Traveller Tue, 15 De
+- [Hilton Furthers Brazil Expansion Plans with Four New Hotels Across New Markets](https://www.hospitalitynet.org/news/4136094/hilton-furthers-brazil-expansion-plans-with-four-new-hotels-across-new-markets) — HospitalityNet Tue, 15 De
+- [What next for AIA and the hotel sector?](https://www.hotelmanagement.net/resource/what-next-aia-and-hotel-sector) — Hotel Management Mon, 14 De
 - [UAE Holiday-Home Operators Are Taking Peak Season Day by Day](https://skift.com/2026/12/15/uae-holiday-home-operators-are-taking-peak-season-day-by-day/) — Skift Tue, 15 De

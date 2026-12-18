@@ -3,13 +3,13 @@
 > WARNING: AI analysis step failed or returned no parseable output this run. Article list below is real; summarized insight sections are missing. Check GitHub Actions log.
 
 ## Real News Sources
-- [Google AI warned about a busy pool at a resort where every villa has its own](https://www.hospitalitynet.org/opinion/4136145/google-ai-warned-about-a-busy-pool-at-a-resort-where-every-villa-has-its-own) — HospitalityNet Thu, 17 De
-- [149-Unit Resort Opportunity at Jiminy Peak](https://www.hotelmanagement.net/resource/149-unit-resort-opportunity-jiminy-peak) — Hotel Management Tue, 15 De
-- [Vail Resorts Wants to Make It Snow and Restarts Funding for Cloud Seeding](https://skift.com/2026/12/17/vail-resorts-wants-to-make-it-snow-and-restarts-funding-for-cloud-seeding/) — Skift Thu, 17 De
-- [Texas high school auditorium features dvLED from SNA Displays](https://www.digitalsignagetoday.com/news/texas-high-school-auditorium-features-dvled-from-sna-displays/) — Digital Signage Today Thu, 17 De
-- [IA agéntica: quién gana y quién pierde en la distribución hotelera](https://www.hosteltur.com/180656_ia-agentica-quien-gana-y-quien-pierde-en-la-distribucion-hotelera.html) — Hosteltur LATAM Fri, 18 De
-- [Jamaica’s Ultra-Luxury Tourism Opportunity: From Miami Learjets to Saudi Arabian Billionaires](https://eturbonews.com/jamaica-ultra-luxury-tourism-private-jets-saudi-arabia-uae/) — eTurboNews Thu, 17 De
+- [2027 Budgets Rest on 1.8% Rate Growth, OYO’s Parent Goes Public, and Hotel AI Faces Its Full-House Test](https://www.hospitalitynet.org/editorial/4136165/2027-budgets-rest-on-18-rate-growth-oyos-parent-goes-public-and-hotel-ai-faces-its-full-house-test) — HospitalityNet Fri, 18 De
+- [Nsign migrates Samsung displays without on-site visits or hardware replacements](https://www.digitalsignagetoday.com/news/nsign-migrates-samsung-displays-without-on-site-visits-or-hardware-replacements/) — Digital Signage Today Fri, 18 De
+- [Hoteles Bestprice da el salto a BME Growth valorada en 54,5 millones de euros](https://www.hosteltur.com/180683_hoteles-bestprice-da-el-salto-a-bme-growth-valorada-en-545-millones-de-euros.html) — Hosteltur LATAM Fri, 18 De
 - [Business Traveller Adventskalender, Tag 18: Gewinnen Sie ein CASO Design WaffleUp Waffeleisen im Wert von 100 Euro!](https://www.businesstraveller.com/competitions/business-traveller-adventskalender-tag-18-gewinnen-sie-ein-caso-design-waffleup-waffeleisen-im-wert-von-100-euro/) — Business Traveller Thu, 17 De
-- [The four biggest challenges facing hotel commercial teams in 2027](https://www.hospitalitynet.org/opinion/4136144/the-four-biggest-challenges-facing-hotel-commercial-teams-in-2027) — HospitalityNet Thu, 17 De
-- [What next for AIA and the hotel sector?](https://www.hotelmanagement.net/resource/what-next-aia-and-hotel-sector) — Hotel Management Mon, 14 De
-- [Morocco’s 2030 World Cup Hotel Push Is Skipping the Middle](https://skift.com/2026/12/16/moroccos-2030-world-cup-hotel-push-is-skipping-the-middle/) — Skift Thu, 17 De
+- [Recast: Delivering world-class service: Lessons in global luxury hospitality](https://www.hospitalitynet.org/podcast/4136164/recast-delivering-world-class-service-lessons-in-global-luxury-hospitality) — HospitalityNet Fri, 18 De
+- [Dollar General taps Big Happy for 3D DOOH campaigns](https://www.digitalsignagetoday.com/news/dollar-general-taps-big-happy-for-3d-dooh-campaigns/) — Digital Signage Today Fri, 18 De
+- [El hotel de lujo del Puerto de Málaga, en el aire tras dos sentencias del TSJA](https://www.hosteltur.com/180678_el-hotel-de-lujo-del-puerto-de-malaga-en-el-aire-tras-dos-sentencias-del-tsja.html) — Hosteltur LATAM Fri, 18 De
+- [Hotel Review: Fort George Belize — Marriott’s Newest Caribbean Autograph Collection Hotel](https://www.businesstraveller.com/tried-tested/hotel-review-fort-george-belize/) — Business Traveller Thu, 17 De
+- [Canary Technologies and Neobookings Announce New Integration for Smoother Direct Bookings](https://www.hospitalitynet.org/news/4136163/canary-technologies-and-neobookings-announce-new-integration-for-smoother-direct-bookings) — HospitalityNet Fri, 18 De
+- [Velotric Florida campaign tapped OOH digital advertising](https://www.digitalsignagetoday.com/news/velotric-florida-campaign-tapped-ooh-digital-advertising/) — Digital Signage Today Thu, 17 De

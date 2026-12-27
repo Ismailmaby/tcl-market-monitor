@@ -9,7 +9,7 @@
 - [Lumana integrates with Hanwha Vision Blaze video system](https://www.digitalsignagetoday.com/news/lumana-integrates-with-hanwha-vision-blaze-video-system/) — Digital Signage Today Thu, 24 De
 - [La plaza de toros de Almadén volverá a ser uno de los hoteles más singulares de España](https://www.hosteltur.com/180751_la-plaza-de-toros-de-almaden-volvera-a-ser-uno-de-los-hoteles-mas-singulares-de-espana.html) — Hosteltur LATAM Sun, 27 De
 - [IHG Checks Into Private Homes, Bangkok Reopens a Historic Landmark, and a German Castle Hotel Fights for Its Future](https://eturbonews.com/global-hotel-hospitality-news-december-20-26-2026/) — eTurboNews Sat, 26 De
-- [The Business Traveller Advent Calendar, Day 24: Win a Stay for Two at a Minor Hotels Property](https://www.businesstraveller.com/competitions/the-business-traveller-advent-calendar-day-24-win-a-stay-for-two-at-a-minor-hotels-property/) — Business Traveller Thu, 24 De
+- [Hotel Review: Hotel de la Coupole Sapa – French Indochine Flair and Fine Dining](https://www.businesstraveller.com/tried-tested/review-hotel-de-la-coupole-sapa/) — Business Traveller Sun, 27 De
 - [The Hotel Upsell Should Feel Like Hospitality, Not a Sales Pitch](https://www.hospitalitynet.org/whitepaper/4136240/the-hotel-upsell-should-feel-like-hospitality-not-a-sales-pitch) — HospitalityNet Sat, 26 De
 - [Hotel Management's 2026 top lists](https://www.hotelmanagement.net/resource/hotel-managements-2026-top-lists) — Hotel Management Tue, 22 De
 - [What Serena Hotels Reveals About Hospitality as Infrastructure](https://skift.com/2026/12/24/what-serena-hotels-reveals-about-hospitality-as-infrastructure/) — Skift Thu, 24 De
